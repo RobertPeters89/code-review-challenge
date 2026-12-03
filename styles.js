@@ -14,6 +14,6 @@ export default createGlobalStyle`
   }
 
   p {
-    color: pink;
+    color: black;
   }
 `;

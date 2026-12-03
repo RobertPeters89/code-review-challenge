@@ -1,11 +1,10 @@
 import styled from "styled-components";
 
-export const Button = ({ setProduct, produkt, productToBuy }) => {
+export const Button = ({ setProduct, produkt }) => {
   return (
     <StyledButton
       onClick={() => {
         setProduct(produkt);
-        console.log(productToBuy);
       }}
     >
       Buy
